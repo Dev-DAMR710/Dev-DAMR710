@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi there, I'm Diego Alejandro! 👋
 
-<!--
-**Dev-DAMR710/Dev-DAMR710** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an **Automation Specialist & Data Engineering Student** passionate about optimizing workflows and building intelligent web ecosystems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠 Tech Stack
+* **Automation & AI:** n8n, OpenAI API, Webhooks, JSON.
+* **Data & Backend:** Python (Pandas), SQL, Google Sheets Automation.
+* **Web Development:** WordPress (Expert), Elementor, HTML/CSS, WooCommerce.
+
+#### 🔭 What I'm working on
+* **AIO SEO Content Generator:** An automated flow connecting n8n + GPT-4 to create SEO-optimized blog posts directly into WordPress.
+* **AI eCommerce Catalog Manager:** A hybrid workflow (n8n + Python) that uses AI to classify products (Simple vs. Variable), map attributes, and generate technical SEO descriptions automatically.
+
+#### 📫 Let's connect!
+* [LinkedIn](https://www.linkedin.com/in/dev-damr/)
+* [Email](mailto:diego710@outlook.com)
