@@ -28,10 +28,23 @@ I'm a **Data Engineering Student & Software Developer** passionate about archite
 
 ---
 
-### 🔭 What I'm working on
+---
 
-*   **Nexo Sabana (SaaS):** Architecting a multi-tenant platform for advertising automation and PIM data management powered by AI autonomous agents.
-*   **B2B Web Infrastructure & Security:** Developing secure, automated digital architectures and optimizing technical workflows for international clients.
+### 🔭 Current Focus & Featured Projects (Nexo Sabana)
+
+*   **Core SaaS Architecture:** Building a multi-tenant platform for advertising automation and PIM data management powered by AI autonomous agents.
+*   **Laboratorio Ciudadano Comunitario:** Developing a CivicTech platform dedicated to community oversight, transparency, and citizen data management.
+*   **Zue Morfh:** Engineering a high-impact digital interactive art project integrating illustrative experiences and binaural audio.
+*   **Data Engineering & Security:** Fortifying server infrastructures, implementing episodic memory for LLMs, and mitigating human-centric cybersecurity vulnerabilities.
+
+### 💼 B2B & Agency Engineering (ROAS 7 Cifras / Hyperlinkse)
+*Delivering scalable technical architectures and automation workflows for enterprise clients.*
+
+*   **HealthTech (QS CMMS):** Engineered a canonical web skeleton and automated pipelines for ultra-fast WordPress deployment and streamlined content curation.
+*   **Heavy Industry (Monzón S.A.S. & NissiPro):** Programmed automated data enrichment workflows for highly technical B2B WooCommerce catalogs and executed technical data analysis for commercial redesigns.
+*   **E-commerce & Events (Loma del Sol):** Built high-conversion, event-driven landing pages and structured dynamic WooCommerce product architectures.
+
+---
 
 #### 📫 Let's connect!
 * [LinkedIn](https://www.linkedin.com/in/dev-damr/)
