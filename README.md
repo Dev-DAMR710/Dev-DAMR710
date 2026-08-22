@@ -1,17 +1,18 @@
 ### Hi there, I'm Diego Alejandro! 👋
 
-I'm an **Automation Specialist & Data Engineering Student** passionate about optimizing workflows and building intelligent web ecosystems.
+I'm a **Data Engineering Student & Software Developer** passionate about architecting scalable AI solutions, fortifying web infrastructure, and building intelligent SaaS ecosystems. 
 
----
+### 🛠 Tech Stack & Skills
 
-#### 🛠 Tech Stack
-* **Automation & AI:** n8n, OpenAI API, Webhooks, JSON.
-* **Data & Backend:** Python (Pandas), SQL, Google Sheets Automation.
-* **Web Development:** WordPress (Expert), Elementor, HTML/CSS, WooCommerce.
+*   **AI & Data Engineering:** Python, SQL, R, FastAPI, Celery, LLM Ecosystems (Gemini, Claude, OpenAI), Episodic Memory Architectures.
+*   **Cybersecurity & Infrastructure:** Linux/Windows Server Hardening (Hetzner), Docker, Human Vulnerability Mitigation, Secure Deployments.
+*   **Databases:** PostgreSQL, Supabase, Qdrant (Vector DBs).
+*   **Web Development:** Next.js, WordPress, WooCommerce, REST APIs, Git/GitHub.
 
-#### 🔭 What I'm working on
-* **AIO SEO Content Generator:** An automated flow connecting n8n + GPT-4 to create SEO-optimized blog posts directly into WordPress.
-* **AI eCommerce Catalog Manager:** A hybrid workflow (n8n + Python) that uses AI to classify products (Simple vs. Variable), map attributes, and generate technical SEO descriptions automatically.
+### 🔭 What I'm working on
+
+*   **Nexo Sabana (SaaS):** Architecting a multi-tenant platform for advertising automation and PIM data management powered by AI autonomous agents.
+*   **B2B Web Infrastructure & Security:** Developing secure, automated digital architectures and optimizing technical workflows for international clients.
 
 #### 📫 Let's connect!
 * [LinkedIn](https://www.linkedin.com/in/dev-damr/)
